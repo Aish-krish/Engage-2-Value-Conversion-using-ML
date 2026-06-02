@@ -1,5 +1,5 @@
 
-# User Engagement Behavior Analysis
+# Customer Engagement Value Prediction
 
 ## Overview
 A machine learning project focused on analyzing customer behavior and predicting purchase values using large-scale e-commerce interaction data.
