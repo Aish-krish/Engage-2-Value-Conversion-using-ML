@@ -1,8 +1,8 @@
 
-# E-commerce Shopper Behavior Analysis
+# User Engagement Behavior Analysis
 
 ## Overview
-A machine learning project focused on analyzing customer shopping behavior and predicting purchase values using large-scale e-commerce interaction data.
+A machine learning project focused on analyzing customer behavior and predicting purchase values using large-scale e-commerce interaction data.
 
 This project demonstrates:
 - Data preprocessing
